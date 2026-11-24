@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 // All content lives in src/content/** and is edited by the host through /admin (Sveltia CMS).
-// Uploaded images go to src/assets/uploads and are referenced relatively ("../../assets/uploads/x.jpg").
+// Uploaded images go to src/assets/uploads and are referenced from the project root ("/src/assets/uploads/x.jpg").
 
 // CMS editors may save an untouched field as "" or null: treat both as "not set".
 const blank = (v: unknown) => (v === '' || v === null ? undefined : v);

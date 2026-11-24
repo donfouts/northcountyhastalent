@@ -17,7 +17,7 @@ backend:
 
 # Uploaded photos are stored with the site and automatically resized/optimized at build time.
 media_folder: src/assets/uploads
-public_folder: ../../assets/uploads
+public_folder: /src/assets/uploads
 
 site_url: https://northcountyhastalent.com
 display_url: https://northcountyhastalent.com
