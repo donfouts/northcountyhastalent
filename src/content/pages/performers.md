@@ -1,5 +1,5 @@
 ---
+eyebrow: The 2027 Lineup So Far
 title: Meet the performers
-eyebrow: The lineup
 intro: Local acts, one unforgettable evening of live music.
 ---
