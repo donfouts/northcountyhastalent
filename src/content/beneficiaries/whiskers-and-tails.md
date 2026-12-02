@@ -1,6 +1,7 @@
 ---
-name: Whiskers & Tails
-blurb: A retail boutique supporting animal welfare and community care in North County San Diego.
-website: https://whiskersandtailsshop.com
+name: SoCal Has Talent
+logo: /src/assets/uploads/319A7111.jpg
+blurb: We open doors to creative and technical careers by funding scholarships for performing artists and vocational students, alongside grants that keep theater programs thriving—ensuring talent and hard work are never held back by cost.
+website: https://SoCalHasTalent.org
 order: 2
 ---
