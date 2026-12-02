@@ -1,29 +1,31 @@
 ---
-title: 2026 Fallbrook Has Talent
+title: Fallbrook Has Talent 2026
+slugHint: ''
 year: 2026
 status: past
 date: 2026-06-06
+dateText: Date coming soon
 time: 4 – 8 PM
-venue: White Horse Ranch
-address: Private residence, Fallbrook, CA
+venue: White Horse Ranch - Private Residence
+address: 462 White Horse Ln, Fallbrook, CA
 ageNote: 21 and over
+auditionsOpen: false
 ticketsOnSale: false
 tixfoxUrl: https://tixfox.co/e/C7ctpkKusK
 ticketTiers:
   - name: VIP Table
-    price: From $600
-    note: Tables of 6 ($600), 8 ($800) or 10 ($1,000)
+    price: From $750
+    note: Tables of 6, 8, or 10
     includes:
       - Lit, tented seating with a prime view
-      - Tableside plated dinner by Firehouse Que & Brew
+      - Dinner by Firehouse Que & Brew
       - Private VIP bar
       - 2 beverage tickets per guest
   - name: General Admission
-    price: $75
+    price: $50
     note: Per person · bring a chair or blanket
     includes:
       - Lawn access for the whole show
-      - $15 Firehouse Que & Brew food coupon
 ticketPolicies:
   - 21 and over event. Valid ID required.
   - No pets, please.
@@ -36,6 +38,7 @@ features:
     text: Every bottle is a surprise
   - title: Ranch BBQ
     text: Catered by Firehouse Que & Brew
+cover: ''
 gallery: []
 ---
 
