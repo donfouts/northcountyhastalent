@@ -1,6 +1,6 @@
 ---
 name: Faith Michael Romo
-photo: /src/assets/uploads/319A7111.jpg
+photo: /src/assets/uploads/319A7445.jpg
 genre: Blues · Pop · Rock · Funk
 shortBio: Fallbrook-born vocalist and bandleader of Faith & The Runaways.
 lineup: Mason Rygh (bass) · Mason Jopes (drums/guitar) · Joey Miranda (keys)
