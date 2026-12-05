@@ -122,12 +122,11 @@ collections:
     format: frontmatter
     create: true
     identifier_field: title
-    slug: '{{year}}-{{fields.slugHint}}'
+    slug: '{{year}}' # page address is the year, e.g. /past-events/2028/
     summary: '{{title}} · {{status}}'
     sortable_fields: [year, title]
     fields:
       - { name: title, label: Event name, widget: string, hint: 'e.g. 2027 North County Has Talent' }
-      - { name: slugHint, label: Short web name, widget: string, required: false, hint: 'Used in the page address, e.g. "fallbrook". Only used when creating.' }
       - { name: year, label: Year, widget: number, value_type: int }
       - { name: status, label: Status, widget: select, options: [upcoming, past], default: upcoming }
       - { name: date, label: Date, widget: datetime, time_format: false, format: 'YYYY-MM-DD', required: false }

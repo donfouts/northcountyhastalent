@@ -17,7 +17,11 @@ import {
 const home = await getPage('home');
 const { current, latestPast } = await getEvents();
 const featured = await getFeaturedEvent();
-const lineup = featured ? await getPerformers(featured.id) : [];
+// With an upcoming event, show only its acts ("coming soon" until any are tagged).
+// With no upcoming event, show the most recent show's acts.
+const lineupEvent = current ?? featured;
+const lineup = lineupEvent ? await getPerformers(lineupEvent.id) : [];
+const lineupComingSoon = !!current && lineup.length === 0;
 const sponsors = featured ? await getSponsors(featured.id) : [];
 
 const ctas = [];
@@ -27,12 +31,13 @@ if (current?.data.auditionsOpen)
 ctas.push({ href: '/sponsors/#become-a-sponsor', label: 'Become a sponsor', variant: 'secondary' as const });
 
 const heroImage = latestPast?.data.cover ?? latestPast?.data.gallery[0]?.image;
-const eyebrow = current ? `${home.data.eyebrow ?? 'Save the date'} · ${current.data.year}` : (home.data.eyebrow ?? '');
+// Shown exactly as entered in /admin; falls back to "Save the date · <year>" when left blank.
+const eyebrow = home.data.eyebrow ?? (current ? `Save the date · ${current.data.year}` : '');
 const when = current ? [eventWhen(current), current.data.venue].filter(Boolean).join(' · ') : undefined;
 const lastYear = latestPast
   ? [formatDate(latestPast.data.date)?.replace(/^\w+, /, ''), latestPast.data.venue].filter(Boolean).join(' · ')
   : undefined;
-const lineupLabel = featured?.data.status === 'upcoming' ? `${featured.data.year} lineup` : `The ${featured?.data.year} lineup`;
+const lineupLabel = `The ${lineupEvent?.data.year} lineup`;
 ---
 
 <Layout>
@@ -71,5 +76,53 @@ const lineupLabel = featured?.data.status === 'upcoming' ? `${featured.data.year
     )
   }
 
+  {
+    lineupComingSoon && (
+      <section class="section">
+        <div class="container">
+          <div class="lineup-soon">
+            <span class="eyebrow">{lineupLabel}</span>
+            <h2>Lineup coming soon</h2>
+            <p class="lead">
+              {current?.data.auditionsOpen
+                ? `Auditions for ${current.data.year} are open. Could the next act on this stage be you?`
+                : `We'll announce the ${current?.data.year} performers here soon.`}
+            </p>
+            <div class="btn-row">
+              {current?.data.auditionsOpen && (
+                <a class="btn btn-primary" href="/audition/">
+                  Audition to perform
+                </a>
+              )}
+              <a class="btn btn-secondary" href="/performers/">
+                Meet past performers
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
   <SupportBand sponsors={sponsors} />
 </Layout>
+
+<style>
+  .lineup-soon {
+    background: var(--surface-2);
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    padding: clamp(28px, 5vw, 48px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+  .lineup-soon .lead {
+    margin-inline: auto;
+  }
+  .lineup-soon .btn-row {
+    justify-content: center;
+  }
+</style>
