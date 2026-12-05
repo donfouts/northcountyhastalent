@@ -38,7 +38,7 @@ features:
     text: Every bottle is a surprise
   - title: Ranch BBQ
     text: Catered by Firehouse Que & Brew
-cover: ''
+cover: /src/assets/uploads/319a5336-1.webp
 photos:
   - /src/assets/uploads/319a4730.webp
   - /src/assets/uploads/319a4762.webp
