@@ -152,5 +152,3 @@ gallery: []
 ---
 
 Our first show brought four local acts to the lawn at White Horse Ranch for an evening of music, a silent auction and a wine pull, benefiting Mentoring for Purpose and Whiskers & Tails.
-
-_Photo gallery coming soon._
