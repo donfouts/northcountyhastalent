@@ -48,6 +48,7 @@ The production theme is **Vintage Marquee**. It's the default; `garden` and `fai
 | Environment variables | `PUBLIC_THEME=marquee`, `PUBLIC_WEB3FORMS_KEY` |
 | Build | `amplify.yml` (Node 22, `npm ci`, `npm run build`, serves `dist/`) |
 | Rewrites | `/<*>` → `/404.html` (404-200), so missing pages return a real 404 |
+| CLI access | IAM user `ncht-deploy` (local profile `ncht`): full control of this Amplify app and the media bucket, nothing else. Domain changes (Route 53, new custom domains) need an admin login. |
 
 ### Pointing the real domains at it (when the host is ready)
 1. Amplify console → the app → **Hosting → Custom domains → Add domain** → `northcountyhastalent.com`, with `www` and the apex both mapped to `main`.
@@ -69,7 +70,7 @@ The S3 bucket blocks all public access and is encrypted and versioned: overwritt
 Upload a batch of originals:
 
 ```sh
-aws s3 cp ./2026-selects/ s3://ncht-media-originals-506145782106/events/2026-fallbrook/ --recursive
+aws s3 cp ./2026-selects/ s3://ncht-media-originals-506145782106/events/2026-fallbrook/ --recursive --profile ncht
 ```
 
 ### Adding an event's gallery
