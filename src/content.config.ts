@@ -87,7 +87,13 @@ const events = defineCollection({
       features: z.array(z.object({ title: z.string(), text: z.string() })).default([]),
       cover: opt(image()),
       gallery: z.array(z.object({ image: image(), caption: text })).default([]),
-    }),
+      // Bulk-uploaded photos (no captions). Shown after the captioned gallery photos.
+      photos: z.array(image()).default([]),
+    })
+    .transform(({ photos, ...e }) => ({
+      ...e,
+      gallery: [...e.gallery, ...photos.map((p) => ({ image: p, caption: undefined }))],
+    })),
 });
 
 const pages = defineCollection({

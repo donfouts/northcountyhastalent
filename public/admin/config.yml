@@ -15,9 +15,24 @@ backend:
     uploadMedia: 'Upload "{{path}}"'
     deleteMedia: 'Delete "{{path}}"'
 
-# Uploaded photos are stored with the site and automatically resized/optimized at build time.
+# Uploaded photos are stored with the site (in this repo). On upload the editor shrinks each photo
+# to at most 2400px and converts it to WebP (~300–600 KB), so phone/camera originals don't bloat
+# the repo. The build then makes the smaller sizes visitors actually download.
+# Full-resolution originals are archived separately in S3 (see README → Media storage).
 media_folder: src/assets/uploads
 public_folder: /src/assets/uploads
+
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      max_file_size: 26214400 # 25 MB per file, before shrinking
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 2400
+          height: 2400
 
 site_url: https://northcountyhastalent.com
 display_url: https://northcountyhastalent.com
@@ -148,11 +163,18 @@ collections:
           - { name: title, label: Title, widget: string }
           - { name: text, label: Text, widget: string }
       - { name: cover, label: Cover photo, widget: image, required: false }
+      - name: photos
+        label: Photo gallery (bulk upload)
+        widget: image
+        multiple: true
+        required: false
+        hint: 'Select many photos at once. They appear in the order listed. Add captions below only for photos that need one.'
       - name: gallery
-        label: Photo gallery
+        label: Captioned photos (optional)
         widget: list
         required: false
         summary: '{{caption}}'
+        hint: 'Shown before the bulk photos.'
         fields:
           - { name: image, label: Photo, widget: image }
           - { name: caption, label: Caption, widget: string, required: false }

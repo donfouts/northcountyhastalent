@@ -1,5 +1,5 @@
 // The visual theme is picked at build time with PUBLIC_THEME (garden | fair | marquee).
-// Each Amplify demo app sets a different value; layouts and content are shared.
+// Defaults to marquee, the production theme; layouts and content are shared.
 
 export const THEMES = {
   garden: {
@@ -21,6 +21,7 @@ export const THEMES = {
 
 export type ThemeName = keyof typeof THEMES;
 
-const raw = (import.meta.env.PUBLIC_THEME ?? 'garden') as string;
-export const themeName: ThemeName = raw in THEMES ? (raw as ThemeName) : 'garden';
+// Production uses Vintage Marquee (chosen Dec 2026). The other themes are kept for reference.
+const raw = (import.meta.env.PUBLIC_THEME ?? 'marquee') as string;
+export const themeName: ThemeName = raw in THEMES ? (raw as ThemeName) : 'marquee';
 export const theme = THEMES[themeName];

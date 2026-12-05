@@ -17,7 +17,7 @@ _Draft v1 · 2026-11-18 · companion to [Requirements.md](Requirements.md)_
 | Repo | `github.com/donfouts/northcountyhastalent` |
 | DNS | The host owns both `northcountyhastalent.com` and `.org` and the old domain at their registrar. Redirects get set up at launch. |
 | Logo | Typeset wordmark for now; a real logo is likely later. The theme keeps the logo swappable as one file. |
-| 2026 gallery | About 50 selected photos (in progress). They'll live in the repo; no external storage needed at that size. |
+| 2026 gallery | About 50 selected photos (in progress). Web copies live in the repo (shrunk to WebP on upload); full-resolution originals are archived in a private S3 bucket. See README → Media storage. |
 | Charities / donate | Keep Mentoring for Purpose, Whiskers & Tails and the Stripe donate link. |
 | Demo URLs | Amplify default URLs for now; `ncht.foutsdev.com` subdomains if needed. |
 | Audition details | Deadline, set length and limits are TBD; placeholder copy for now. |
@@ -140,4 +140,4 @@ This needs DNS or registrar access for the old domain, which the WordPress desig
 1. **Host CMS login:** will the host log in to `/admin` with their own GitHub account, added as a collaborator on the repo, or share one? Their own account is recommended.
 2. **Audition details:** submission deadline, set length and any age or genre limits (TBD).
 3. **Mailbox:** when will `info@northcountyhastalent.com` exist, so the forms can switch to it?
-4. **Theme pick:** choose after the host has reviewed the three demos.
+4. **Theme pick:** decided: Vintage Marquee (Dec 2026). The garden and fair demo apps were removed.

@@ -39,6 +39,7 @@ features:
   - title: Ranch BBQ
     text: Catered by Firehouse Que & Brew
 cover: ''
+photos: []
 gallery: []
 ---
 

@@ -7,7 +7,7 @@ frontend:
         - npm ci
     build:
       commands:
-        # PUBLIC_THEME (garden | fair | marquee) and PUBLIC_WEB3FORMS_KEY are set per Amplify app
+        # PUBLIC_WEB3FORMS_KEY is set on the Amplify app; the theme defaults to marquee
         - npm run build
   artifacts:
     baseDirectory: dist

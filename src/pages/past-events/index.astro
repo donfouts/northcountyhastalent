@@ -29,7 +29,7 @@ const { past } = await getEvents();
                 </span>
                 <span class="card-title">{e.data.title}</span>
                 <span style="color: var(--muted)">
-                  {e.data.gallery.length ? `${e.data.gallery.length} photos` : 'Photos coming soon'}
+                  {e.data.gallery.length ? `${e.data.gallery.length} photo${e.data.gallery.length === 1 ? '' : 's'}` : 'Photos coming soon'}
                 </span>
               </div>
             </a>
