@@ -11,7 +11,6 @@ tiktok: https://www.tiktok.com/t/ZP8xrsANt/
 youtube: ''
 video: ''
 events:
-  - 2026-fallbrook
   - '2027'
 order: 4
 draft: false
