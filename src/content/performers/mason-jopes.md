@@ -1,6 +1,6 @@
 ---
 name: Mason Jopes
-photo: /src/assets/uploads/Mason Jopes.jpg
+photo: /src/assets/uploads/319A5874.jpg
 genre: Old Country · Classic Rock
 shortBio: Fallbrook-raised singer-songwriter who has been performing live since age 16.
 lineup: ''
