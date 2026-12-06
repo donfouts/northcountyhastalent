@@ -12,8 +12,9 @@ youtube: ''
 video: ''
 events:
   - 2026-fallbrook
+  - '2027'
 order: 1
 draft: false
 ---
 
-The 4 Keys are a roaming barbershop quartet who perform close harmonies for guests throughout the event. Don has sung since elementary school and was introduced to barbershop by his father. He met his fellow Keys through the Wine Valley Harmonizers of Temecula in 2026.
+The 4 Keys are a roaming barbershop quartet performing close harmonies for guests throughout the event. Don has sung since elementary school and was introduced to barbershop by his father. He met his fellow Keys through the Wine Valley Harmonizers of Temecula in 2026.
