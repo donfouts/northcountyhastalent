@@ -1,6 +1,6 @@
 ---
 name: The 4 Keys
-photo: /src/assets/uploads/319A5242.jpg
+photo: /src/assets/uploads/four-keys.webp
 genre: Barbershop · Harmony
 shortBio: A roaming barbershop quartet bringing close four-part harmony to guests throughout the evening.
 lineup: 'Lead: Don · Tenor: Genesis · Baritone: Jessie · Bass: Will'
