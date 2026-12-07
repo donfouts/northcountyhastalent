@@ -1,8 +1,10 @@
 ---
 name: Rise & Revel
-website: https://rnrbarco.com/
+logo: /src/assets/uploads/rise-and-revel-logo.webp
 tier: Community
+website: https://rnrbarco.com/
 events:
   - 2026-fallbrook
 order: 4
+draft: false
 ---
