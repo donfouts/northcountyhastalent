@@ -1,6 +1,6 @@
 ---
 name: Backdraft
-logo: ''
+logo: /src/assets/uploads/backdraft.webp
 tier: Community
 website: https://www.facebook.com/p/Backdraft-Bar-Grill-61553533221755/
 events:
