@@ -5,6 +5,7 @@ tier: Community
 website: https://rnrbarco.com/
 events:
   - 2026-fallbrook
+  - '2027'
 order: 4
 draft: false
 ---
