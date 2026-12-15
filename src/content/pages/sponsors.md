@@ -1,7 +1,7 @@
 ---
-title: Our sponsors
 eyebrow: Thank you
-intro: These local businesses make the event possible. Please support them.
+title: Our Sponsors
+intro: These SoCal businesses make the event possible. Please support them.
 ---
 
 ## Become a sponsor
