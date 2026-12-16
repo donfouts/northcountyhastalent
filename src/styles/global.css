@@ -591,15 +591,6 @@ p {
   border-radius: var(--radius);
   padding: 20px 22px;
 }
-[data-theme='marquee'] .feature::before {
-  content: 'Admit one';
-  display: block;
-  font-family: var(--font-label);
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--eyebrow);
-  font-size: 0.95rem;
-}
 [data-theme='marquee'] .feature-title {
   font-family: var(--font-label);
   color: var(--primary);
@@ -678,9 +669,16 @@ p {
   color: var(--ink);
   text-decoration: none;
 }
+/* Logos fill the whole (square) tile; nothing is cropped. */
+.logo-tile:has(img) {
+  aspect-ratio: 1;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
 .logo-tile img {
-  max-height: 52px;
-  width: auto;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
 }
 [data-theme='marquee'] .logo-tile {

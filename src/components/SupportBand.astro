@@ -33,7 +33,7 @@ const names = beneficiaries.map((b) => b.data.name).join(' & ');
       <div class="logo-wall">
         {
           sponsors.map((sp) => {
-            const inner = sp.data.logo ? <Image src={sp.data.logo} alt={sp.data.name} height={104} /> : sp.data.name;
+            const inner = sp.data.logo ? <Image src={sp.data.logo} alt={sp.data.name} width={Math.min(500, sp.data.logo.width)} /> : sp.data.name;
             return sp.data.website ? (
               <a class="logo-tile" href={sp.data.website}>
                 {inner}

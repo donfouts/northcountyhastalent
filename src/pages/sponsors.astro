@@ -30,8 +30,8 @@ const tiers = (['Presenting', 'Gold', 'Community'] as const)
                 const { Content: Bio } = await render(sp);
                 return (
                   <article class="card">
-                    <div class="logo-tile" style="min-height: 140px; border-radius: 0;">
-                      {sp.data.logo ? <Image src={sp.data.logo} alt={sp.data.name} height={200} /> : <span>{sp.data.name}</span>}
+                    <div class="logo-tile" style="border-radius: 0;">
+                      {sp.data.logo ? <Image src={sp.data.logo} alt={sp.data.name} width={Math.min(800, sp.data.logo.width)} /> : <span>{sp.data.name}</span>}
                     </div>
                     <div class="card-body">
                       <span class="card-title">{sp.data.name}</span>
